@@ -169,6 +169,10 @@ PYTHONPATH=src python -m cProfile -s cumulative main.py --input data/values.txt 
 PYTHONPATH=src python -m timeit -s "from statistics_calculator.analyzers.dataset import Dataset; data = Dataset.from_file('data/values.txt')" "data()"
 ```
 
+```bash
+PYTHONPATH=src python -m timeit -s "from statistics_calculator.analyzers.dataset import Dataset" "Dataset.from_file('data/values.txt')"
+```
+
 ## Логирование
 
 Для журналирования используется стандартный модуль `logging`.
