@@ -191,6 +191,4 @@ PYTHONPATH=src python -m timeit -s "from statistics_calculator.analyzers.dataset
 
 ## Автор
 
-GitHub: [Zeimchik](https://github.com/Zeimchik)
-
-Репозиторий проекта: https://github.com/Zeimchik/statistics-calculator
+Парчук Илья Олеговичк ИТ-1-2026.
